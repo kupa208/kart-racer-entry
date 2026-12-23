@@ -6,7 +6,7 @@
 ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/kupa208/kart-racer-entry/reward.svg)
 
 Entry for the make.fun bounty **Make the best kart racer game**:
-https://make.fun/bounty/best-kart-racer-game-20261222-1600
+[https://make.fun/bounty/best-kart-racer-game-20261222-1600](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 Eight paper-lantern karts race three laps of a sunset river-town circuit.
 You start fifth on the grid, chase seven AI rivals through riverside
